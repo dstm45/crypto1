@@ -196,8 +196,8 @@ void decode(char *texte, char *cle, int size) {
 }
 
 int main(void) {
-  char message[] = "Hello, World! Vigenere Cipher avec HashMap.";
-  char cle[] = "caca";
+  char message[] = "je suis malade";
+  char cle[] = "papap";
   int size = (int)strlen(message);
 
   printf("Original:  %s\n", message);
